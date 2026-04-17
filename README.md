@@ -6,7 +6,7 @@ Data are sourced from files maintained at [this repository](https://github.com/B
 
 ## Usage
 
-This API currently supports **2 languages**. To access information in a specific language, replace `{language}` in the URL with one of the supported language codes listed below.
+This API currently supports **3 languages**. To access information in a specific language, replace `{language}` in the URL with one of the supported language codes listed below.
 
 ```http
 GET https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/{language}
@@ -18,6 +18,7 @@ GET https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/{language
 | --------------------- | ------------- |
 | English               | en            |
 | Chinese (Simplified)  | zh-CN         |
+| Portuguese (Brazil)   | pt-BR         |
 
 ## Adding More Languages
 
