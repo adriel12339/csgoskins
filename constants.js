@@ -109,11 +109,6 @@ export const LANGUAGES_URL = [
     //     url: getLanguageUrl("koreana"),
     // },
     // {
-    // language: "koreana",
-    // folder: "ko",
-    // url: getLanguageUrl("koreana"),
-    // },
-    // {
     //     language: "spanish (Latin America)",
     //     folder: "es-MX",
     //     url: getLanguageUrl("latam"),
@@ -123,11 +118,6 @@ export const LANGUAGES_URL = [
     //     folder: "no",
     //     url: getLanguageUrl("norwegian"),
     // },
-    //   {
-    //     language: "pirate",
-    //     folder: "pirate",
-    //     url: getLanguageUrl("pirate"),
-    //   },
     // {
     //     language: "polish",
     //     folder: "pl",
@@ -142,11 +132,6 @@ export const LANGUAGES_URL = [
     //     language: "romanian",
     //     folder: "ro",
     //     url: getLanguageUrl("romanian"),
-    // },
-    // {
-    //     language: "schinese_pw",
-    //     folder: "zh-CN",
-    //     url: getLanguageUrl("schinese_pw"),
     // },
     // {
     //     language: "swedish",
